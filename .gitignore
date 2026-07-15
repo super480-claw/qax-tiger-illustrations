@@ -4,6 +4,8 @@ Thumbs.db
 # Local generated outputs
 generated/
 outputs/
+output/
+tmp/
 dist/
 
 # Local editor files
